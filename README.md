@@ -1,28 +1,64 @@
-# Supply Chain Analytics with Excel
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ousdem94-crypto/sql-supply-chain-analytics/main/images/supply_chain_banner.png"
+       alt="Supply Chain Analytics Banner"
+       width="100%">
+</p>
 
-## Présentation du projet
+<h1 align="center">📊 Analyse de la chaîne d'approvisionnement avec Excel</h1>
+
+<p align="center">
+  Analyse commerciale • Inventaire • Prévisions • Fournisseurs • Promotions • Dashboard
+</p>
+
+<p align="center">
+
+![Excel](https://img.shields.io/badge/Excel-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Preparation-5A2D82?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Supply%20Chain-orange?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
+
+</p>
+
+---
+
+# 📑 Sommaire
+
+- [📌 Présentation du projet](#-présentation-du-projet)
+- [🎯 Problématique métier](#-problématique-métier)
+- [🗂️ Jeu de données](#️-jeu-de-données)
+- [🛠️ Outils utilisés](#️-outils-utilisés)
+- [🔎 Analyses exploratoires (EDA)](#-analyses-exploratoires-eda)
+- [📊 Tableau de bord Excel](#-tableau-de-bord-excel)
+- [📁 Fichiers du projet](#-fichiers-du-projet)
+- [⚠️ Limites et apprentissages](#️-limites-et-apprentissages)
+- [👨‍💻 Auteur](#-auteur)
+
+---
+
+## 📌 Présentation du projet
 
 Ce projet est mon premier projet pratique d'analyse de données avec Microsoft Excel. L'objectif est d'explorer un jeu de données Supply Chain, de répondre à plusieurs questions métier et de présenter les principaux résultats dans un tableau de bord interactif.
 
 Le projet est réalisé dans une démarche d'apprentissage progressif : les analyses et les visualisations sont documentées au fur et à mesure, sans chercher à produire un résultat artificiellement parfait.
 
-## Problématique métier
+## 🎯 Problématique métier
 
 **Comment exploiter les données de la chaîne d'approvisionnement pour comprendre la performance commerciale, suivre les stocks, évaluer les prévisions, comparer les fournisseurs et les entrepôts, et repérer certains risques opérationnels ?**
 
-## Jeu de données
+## 🗂️ Jeu de données
 
 - **91 250 observations** couvrant l'année 2024.
 - 50 SKU, 5 entrepôts, 10 fournisseurs et 4 régions.
 - Données portant notamment sur les ventes, les stocks, les délais fournisseurs, les points de commande, les prévisions et les promotions.
 
-## Outils utilisés
+## 🛠️ Outils utilisés
 
 - **Microsoft Excel** : formules, filtres avancés, tableaux croisés dynamiques, graphiques, segments et tableaux de bord.
 - **Power Query** : importation, préparation et contrôles de données.
 - **GitHub** : documentation et suivi des versions.
 
-## Analyses exploratoires (EDA)
+## 🔎 Analyses exploratoires (EDA)
 
 Sept axes métier ont été réalisés dans le classeur d'analyse :
 
@@ -46,7 +82,7 @@ Sept axes métier ont été réalisés dans le classeur d'analyse :
 
 **Précaution d'interprétation :** les écarts observés entre les périodes avec et sans promotion indiquent une association, pas une preuve que la promotion est à elle seule la cause des différences.
 
-## Tableau de bord Excel
+## 📊 Tableau de bord Excel
 
 Le tableau de bord est conservé dans un classeur séparé afin d'alléger le classeur d'analyse et de limiter les ralentissements sur l'ordinateur utilisé pour ce projet.
 
@@ -61,28 +97,39 @@ Il contient :
 
 ### Aperçu du tableau de bord
 
-![Vue générale du dashboard Excel](./images/dashboard_overview.PNG)
+<p align="center">
+  <img src="./images/dashboard_overview.PNG" alt="Vue générale du dashboard Excel" width="90%">
+</p>
 
-![Section consacrée à l'impact des promotions](./images/dashboard_promotions.PNG)
+<p align="center">
+  <img src="./images/dashboard_promotions.PNG" alt="Impact des promotions" width="90%">
+</p>
 
-## Fichiers du projet
+## 📁 Fichiers du projet
 
 - **Classeur d'analyse :** [Supply_Chain_EXCEL_v04.xlsx](./Supply_Chain_EXCEL_v04.xlsx)
 - **Classeur du tableau de bord :** [Supply_Chain_EXCEL_Dashboard.xlsx](./Supply_Chain_EXCEL_Dashboard.xlsx)
 
 ### Note sur les liaisons externes du dashboard
 
-Les trois KPI de l'impact des promotions récupèrent leurs valeurs depuis le classeur d'analyse v04 au moyen de liaisons externes Excel. Après téléchargement des deux fichiers sur un autre ordinateur, Excel peut demander de rétablir ou de mettre à jour ces liaisons. Les valeurs copiées dans le classeur Dashboard ne constituent pas une connexion automatique à distance à GitHub.
+Les trois KPI de l'impact des promotions récupèrent leurs valeurs depuis le classeur d'analyse v04 au moyen de liaisons externes Excel. Après téléchargement des deux fichiers sur un autre ordinateur, Excel peut demander de rétablir ou de mettre à jour ces liaisons.
 
-## Limites et apprentissages
+## ⚠️ Limites et apprentissages
 
 - Le tableau de bord représente une première réalisation avec Excel ; il sera amélioré au fil des projets.
 - Les KPI de promotions dépendent d'une liaison entre les deux classeurs.
 - Les comparaisons avec et sans promotion sont descriptives et ne constituent pas une analyse causale.
 - La priorité a été donnée à la compréhension des indicateurs, à la cohérence des calculs et à la réalisation pratique plutôt qu'à une mise en forme parfaite.
 
-## Statut
+## 👨‍💻 Auteur
 
-**Sept analyses EDA réalisées — premier dashboard interactif construit — documentation et publication du projet en cours.**
+**Ousmane DEMBELE**  
+Data Analyst | SQL | Excel | Power BI | Data Analytics appliquée à l'Agriculture et à l'Agroalimentaire
 
-Ce projet constitue une première étape dans mon apprentissage de l'analyse de données. Les prochains projets permettront d'améliorer progressivement les analyses, la visualisation et la maîtrise des outils.
+- [GitHub](https://github.com/ousdem94-crypto)
+- [Projet SQL associé](https://github.com/ousdem94-crypto/sql-supply-chain-analytics)
+
+---
+
+⭐ Si ce projet vous a intéressé, n'hésitez pas à lui attribuer une étoile sur GitHub.
+
