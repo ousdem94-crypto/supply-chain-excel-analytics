@@ -1,92 +1,88 @@
 # Supply Chain Analytics with Excel
 
-## 1. Présentation du projet
+## Présentation du projet
 
-Ce projet consiste à analyser un jeu de données Supply Chain à l'aide de Microsoft Excel afin de transformer les données opérationnelles en informations utiles à la prise de décision.
+Ce projet est mon premier projet pratique d'analyse de données avec Microsoft Excel. L'objectif est d'explorer un jeu de données Supply Chain, de répondre à plusieurs questions métier et de présenter les principaux résultats dans un tableau de bord interactif.
 
-Il s'inscrit dans une démarche d'apprentissage pratique du métier de Data Analyst, en mettant l'accent sur les problématiques métier, l'analyse exploratoire des données (EDA) et la communication des résultats.
+Le projet est réalisé dans une démarche d'apprentissage progressif : les analyses et les visualisations sont documentées au fur et à mesure, sans chercher à produire un résultat artificiellement parfait.
 
-## 2. Problématique métier
+## Problématique métier
 
-**Comment exploiter les données de la chaîne d'approvisionnement pour mieux comprendre la performance commerciale, maîtriser les stocks, évaluer les prévisions de demande et identifier les risques opérationnels ?**
+**Comment exploiter les données de la chaîne d'approvisionnement pour comprendre la performance commerciale, suivre les stocks, évaluer les prévisions, comparer les fournisseurs et les entrepôts, et repérer certains risques opérationnels ?**
 
-## 3. Objectifs de l'analyse
+## Jeu de données
 
-- Analyser les ventes et la performance des produits (SKU).
-- Évaluer les niveaux de stock et les risques de rupture.
-- Étudier les écarts entre la demande réelle et les prévisions.
-- Examiner les délais moyens des fournisseurs.
-- Comparer les performances des entrepôts et des régions.
-- Identifier les indicateurs utiles à la prise de décision.
+- **91 250 observations** couvrant l'année 2024.
+- 50 SKU, 5 entrepôts, 10 fournisseurs et 4 régions.
+- Données portant notamment sur les ventes, les stocks, les délais fournisseurs, les points de commande, les prévisions et les promotions.
 
-## 4. Jeu de données
+## Outils utilisés
 
-Le jeu de données utilisé contient **91 250 lignes** couvrant l'année 2024.
+- **Microsoft Excel** : formules, filtres avancés, tableaux croisés dynamiques, graphiques, segments et tableaux de bord.
+- **Power Query** : importation, préparation et contrôles de données.
+- **GitHub** : documentation et suivi des versions.
 
-Il comprend notamment des informations sur les produits, les entrepôts, les fournisseurs, les ventes, les stocks, les délais d'approvisionnement et les prévisions de demande.
+## Analyses exploratoires (EDA)
 
-## 5. Outils utilisés
+Sept axes métier ont été réalisés dans le classeur d'analyse :
 
-- **Microsoft Excel** : exploration des données (EDA), formules, analyses et visualisations.
-- **Power Query** : importation, nettoyage, contrôle de qualité et préparation des données, ainsi que réalisation de certaines étapes de l’EDA 01 — Performance SKU.
-- GitHub pour la documentation et le suivi des versions du projet
+| Analyse | Question / objectif |
+|---|---|
+| **EDA-01 — Performance commerciale des SKU** | Quels SKU contribuent le plus au chiffre d'affaires et comment se répartit la contribution du portefeuille ? |
+| **EDA-02 — Inventaire** | Quelle est la répartition des observations selon le statut de risque de stock, notamment par entrepôt ? |
+| **EDA-03 — Demande et prévisions** | Quels SKU présentent les écarts moyens les plus élevés entre les ventes et les prévisions ? |
+| **EDA-04 — Fournisseurs** | Comment se comparent les délais moyens et les écarts de délai entre fournisseurs ? |
+| **EDA-05 — Entrepôts et régions** | Comment les unités vendues se répartissent-elles entre les entrepôts et les régions ? |
+| **EDA-06 — Risque Supply Chain** | Quels enregistrements présentent un risque de stock au regard du niveau de stock et du point de commande ? |
+| **EDA-07 — Analyse des promotions** | Comment les ventes, le chiffre d'affaires et la marge brute moyens diffèrent-ils selon la présence d'une promotion ? |
 
-## 6. Analyses métier
+### Quelques résultats documentés
 
-| Module | Objectif | Statut |
-|---|---|---|
-| EDA 01 — Performance SKU | Étudier les ventes, le chiffre d'affaires et les marges | Première analyse publiée |
-| EDA 02 — Inventaire | Examiner les niveaux de stock et les indicateurs d'inventaire | À réaliser |
-| EDA 03 — Prévisions de demande | Étudier les écarts entre ventes réelles et prévisions | À réaliser |
-| EDA 04 — Fournisseurs | Comparer les délais d'approvisionnement | À réaliser |
-| EDA 05 — Entrepôts et régions | Comparer les volumes vendus selon les zones et les entrepôts | À réaliser |
-| EDA 06 — Risques Supply Chain | Étudier les indicateurs de risque liés aux stocks | À réaliser |
+- **EDA-01 :** SKU_38, SKU_40 et SKU_11 figurent parmi les principales références en chiffre d'affaires. Il faut cumuler 38 SKU sur 50 pour atteindre environ 80 % du chiffre d'affaires.
+- **EDA-02 / EDA-06 :** le classeur recense 4 787 observations classées « Risque » sur 91 250, soit environ 5,25 % selon l'indicateur calculé.
+- **EDA-04 :** les délais moyens sont comparés pour les 10 fournisseurs.
+- **EDA-05 :** les volumes vendus sont comparés entre 5 entrepôts et 4 régions.
+- **EDA-07 :** les moyennes par observation sont plus élevées dans les enregistrements avec promotion : environ 24,9 unités contre 19,5 ; 456,85 de CA contre 356,08 ; et 151,68 de marge brute contre 118,10.
 
-## 7. EDA 01 — Performance commerciale des SKU
+**Précaution d'interprétation :** les écarts observés entre les périodes avec et sans promotion indiquent une association, pas une preuve que la promotion est à elle seule la cause des différences.
 
-### Question métier
+## Tableau de bord Excel
 
-**Quels SKU contribuent le plus au chiffre d'affaires, et quelle est la concentration du portefeuille ?**
+Le tableau de bord est conservé dans un classeur séparé afin d'alléger le classeur d'analyse et de limiter les ralentissements sur l'ordinateur utilisé pour ce projet.
 
-### Méthode
+Il contient :
+- quatre KPI principaux : chiffre d'affaires, unités vendues, marge brute et stock total ;
+- des segments pour l'entrepôt, la région et le SKU ;
+- le chiffre d'affaires par entrepôt et par région ;
+- l'évolution mensuelle des unités vendues et des prévisions ;
+- le Top 5 des produits vendus ;
+- le Top 3 des fournisseurs ;
+- une section présentant les variations moyennes associées aux promotions.
 
-- Calcul du chiffre d'affaires, du coût des marchandises vendues et de la marge brute par SKU.
-- Classement des 50 SKU selon leur chiffre d'affaires.
-- Calcul de la part de chiffre d'affaires et de la part cumulée.
-- Utilisation d'une analyse de Pareto pour examiner la concentration du chiffre d'affaires.
-- Comparaison du classement par chiffre d'affaires avec celui par marge brute.
+### Aperçu du tableau de bord
 
-### Premiers enseignements
+![Vue générale du dashboard Excel](./images/dashboard_overview.webp)
 
-- **SKU_38, SKU_40 et SKU_11** figurent parmi les SKU les plus contributeurs au chiffre d'affaires.
-- Il faut cumuler **38 SKU sur 50** pour atteindre environ **80 % du chiffre d'affaires**. Le chiffre d'affaires est donc réparti entre une part importante du portefeuille, plutôt que concentré uniquement sur quelques références.
-- Le classement par chiffre d'affaires ne suffit pas à juger la rentabilité : il doit être complété par l'analyse de la marge brute.
-- Le classement et le graphique de Pareto servent à prioriser les références à examiner, sans remplacer l'analyse des coûts, des marges et des contraintes opérationnelles.
+![Section consacrée à l'impact des promotions](./images/dashboard_promotions.webp)
 
-### Visuels de l'analyse
+## Fichiers du projet
 
-#### Pareto du chiffre d'affaires par SKU
+- **Classeur d'analyse :** [Supply_Chain_EXCEL_v04.xlsx](./Supply_Chain_EXCEL_v04.xlsx)
+- **Classeur du tableau de bord :** [Supply_Chain_EXCEL_Dashboard.xlsx](./Supply_Chain_EXCEL_Dashboard.xlsx)
 
-![Pareto du chiffre d'affaires par SKU](./images/graphique_pareto.PNG)
+### Note sur les liaisons externes du dashboard
 
-Le graphique compare le chiffre d'affaires individuel de chaque SKU (barres) à la part cumulée du chiffre d'affaires (courbe).
+Les trois KPI de l'impact des promotions récupèrent leurs valeurs depuis le classeur d'analyse v04 au moyen de liaisons externes Excel. Après téléchargement des deux fichiers sur un autre ordinateur, Excel peut demander de rétablir ou de mettre à jour ces liaisons. Les valeurs copiées dans le classeur Dashboard ne constituent pas une connexion automatique à distance à GitHub.
 
-#### Tableau de performance des SKU
+## Limites et apprentissages
 
-![Tableau de performance des SKU](./images/performnce_sku.PNG)
+- Le tableau de bord représente une première réalisation avec Excel ; il sera amélioré au fil des projets.
+- Les KPI de promotions dépendent d'une liaison entre les deux classeurs.
+- Les comparaisons avec et sans promotion sont descriptives et ne constituent pas une analyse causale.
+- La priorité a été donnée à la compréhension des indicateurs, à la cohérence des calculs et à la réalisation pratique plutôt qu'à une mise en forme parfaite.
 
-Le tableau présente notamment le chiffre d'affaires, le coût des marchandises vendues, la marge brute, le rang selon le chiffre d'affaires, la part cumulée, la classification ABC et l'écart entre les rangs de chiffre d'affaires et de marge.
+## Statut
 
-**Classeur Excel :** [EDA_01_Performance_SKU.xlsx](./EDA_01_Performance_SKU.xlsx)
+**Sept analyses EDA réalisées — premier dashboard interactif construit — documentation et publication du projet en cours.**
 
-## 8. Démarche de travail
-
-Le projet est réalisé progressivement. Chaque module est analysé, vérifié et documenté avant sa publication.
-
-Les conclusions sont ajoutées au fur et à mesure de la validation des résultats. Le tableau de bord global sera développé dans une étape ultérieure.
-
-## 9. Statut du projet
-
-**En cours de réalisation.**
-
-Ce portfolio évoluera progressivement avec les analyses, les visualisations et les enseignements tirés du projet.
+Ce projet constitue une première étape dans mon apprentissage de l'analyse de données. Les prochains projets permettront d'améliorer progressivement les analyses, la visualisation et la maîtrise des outils.
