@@ -61,9 +61,9 @@ Il contient :
 
 ### Aperçu du tableau de bord
 
-![Vue générale du dashboard Excel](./images/dashboard_overview.webp)
+![Vue générale du dashboard Excel](./images/dashboard_overview.PNG)
 
-![Section consacrée à l'impact des promotions](./images/dashboard_promotions.webp)
+![Section consacrée à l'impact des promotions](./images/dashboard_promotions.PNG)
 
 ## Fichiers du projet
 
