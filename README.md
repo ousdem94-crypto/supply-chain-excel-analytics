@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ousdem94-crypto/sql-supply-chain-analytics/main/images/supply_chain_banner.png"
+  <img src="https://raw.githubusercontent.com/ousdem94-crypto/supply-chain-excel-analytics/main/images/supply_chain_excel_banner.png"
        alt="Supply Chain Analytics Banner"
        width="100%">
 </p>
